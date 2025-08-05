@@ -2,11 +2,6 @@
 
 A modern, feature-rich AI chat application. It's fast, has lots of features, and is open-source.
 
-![llamachat](public/opengraph.jpg)
-
-🔗 **Live demo →** [https://llamachat.com](https://llamachat.com)
-
-📚 **Documentation →** [https://docs.llamachat.com](https://docs.llamachat.com)
 
 ## Core features
 
@@ -34,15 +29,6 @@ A modern, feature-rich AI chat application. It's fast, has lots of features, and
 - **Beautiful, modern interface** with multiple theming options
 - **Normal/Wide chat view** options
 - **Responsive design** for all devices
-
-## Quick start
-
-### Option 1: Use Hosted Version
-Simply visit [https://llamachat.com](https://llamachat.com) and sign up for an account.
-
-### Option 2: Self-Hosted Deployment
-Follow our [Vercel deployment guide](https://docs.llamachat.com/deployment/vercel) to set up your own instance.
-
 
 
 ## Footnotes
